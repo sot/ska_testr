@@ -1,0 +1,15 @@
+# Excludes
+- kadi*long*
+- cheta*long*
+- acisfp_check
+- acis_taco
+- acis_thermal_check
+- dea_check
+- dpa_check
+- psmc_check
+- find_attitude
+- agasc
+- chandra_limits
+- cheta
+- mica
+- proseco
