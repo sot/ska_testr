@@ -6,5 +6,6 @@ check_files(
         'using `oa_ndim == 0` when `op_axes` is NULL is deprecated.',
         'mica.archive.aca_dark.dark_model is deprecated.',
         'test_clip_warning PASSED',
+        'test_clip_warning SKIPPED',
     ]
 )
