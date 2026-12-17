@@ -13,3 +13,10 @@
 - cheta
 - mica
 - proseco
+
+# MAUDE is missing ASVT data (Dec 2026). Remove these exclusions once it is restored.
+-chandra_aca/tests/test_aca_image.py::test_get_short_range_aca_images
+-chandra_aca/tests/test_aca_image.py::test_get_asvt_tccd_aca_images
+-chandra_aca/tests/test_aca_image.py::test_get_aca_image_maude_channel
+-chandra_aca/tests/test_dark_subtract.py::test_get_tccd_data_asvt
+-maude/tests/test_maude.py::test_subset_vds_test_channel
